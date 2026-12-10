@@ -12,10 +12,14 @@
     <HeroSection />
     <LazyAboutSection />
     <LazySkillsSection />
+    <LazyServicesSection />
     <LazyExperienceSection />
     <LazyProjectsSection />
+    <LazyCaseStudiesSection />
     <LazyContactSection />
     
     <LazyFooter />
+
+    <WhatsAppButton />
   </main>
 </template>

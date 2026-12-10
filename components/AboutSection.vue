@@ -105,7 +105,7 @@ onMounted(() => {
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
             </span>
-            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-neutral-300">Lahore, PK · Open to work</span>
+            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-neutral-300">Lahore, PK · Available for freelance</span>
           </div>
           <div class="about-img-container overflow-hidden w-full aspect-[4/5] rounded-tl-[60px] rounded-br-[60px] border border-white/10 bg-neutral-900 relative">
             <div class="absolute inset-0 flex items-center justify-center opacity-30 flex-col gap-4">

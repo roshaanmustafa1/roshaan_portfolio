@@ -237,7 +237,7 @@ onUnmounted(() => {
           </span>
           <span
             class="text-xs font-mono uppercase tracking-[0.25em] text-neutral-400"
-            >Open to Work · Lahore, PK</span
+            >Available for Freelance Projects · Lahore, PK</span
           >
         </div>
         <div
@@ -486,7 +486,7 @@ onUnmounted(() => {
               <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75"></span>
               <span class="relative inline-flex h-2 w-2 rounded-full bg-green-500"></span>
             </span>
-            <span class="font-mono text-[11px] text-neutral-200">open to work</span>
+            <span class="font-mono text-[11px] text-neutral-200">available for freelance</span>
           </div>
         </div>
       </div>
