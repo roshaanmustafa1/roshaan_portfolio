@@ -145,7 +145,7 @@ onMounted(() => {
           <!-- Stats Grid -->
           <div class="grid grid-cols-3 gap-4 md:gap-6 about-reveal">
             <div class="flex flex-col gap-2 rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">
-              <span class="stat-count text-4xl md:text-5xl font-black tracking-tighter text-white" data-target="3">3+</span>
+              <span class="stat-count text-4xl md:text-5xl font-black tracking-tighter text-white" data-target="5">5+</span>
               <span class="text-[10px] md:text-xs uppercase tracking-widest text-neutral-500 font-bold">Years Exp.</span>
             </div>
             <div class="flex flex-col gap-2 rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">

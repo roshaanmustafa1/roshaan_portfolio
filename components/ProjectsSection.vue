@@ -73,7 +73,7 @@ const projectsList = [
     link: 'https://wooftrolly.com'
   },
   {
-    id: 10,
+    id: 23,
     title: 'Black Bullet',
     category: 'Vue',
     image: '/Projects/black_bullet.webp',
