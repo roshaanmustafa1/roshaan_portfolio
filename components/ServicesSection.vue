@@ -5,6 +5,9 @@ import ScrollTrigger from 'gsap/ScrollTrigger'
 import { Check, Clock, ArrowUpRight } from 'lucide-vue-next'
 import { services, servicesNote } from '@/utils/services'
 import { whatsappLink } from '@/utils/site'
+import { currencies, formatPrice } from '@/utils/currency'
+
+const { code: currency, detect, setCurrency } = useCurrency()
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -15,6 +18,7 @@ const enquiry = (title: string) =>
   whatsappLink(`Hi Roshaan, I'm interested in your "${title}" service. Can we discuss my project?`)
 
 onMounted(() => {
+  detect()
   setTimeout(() => {
     if (!sectionRef.value) return
     ctx = gsap.context(() => {
@@ -54,6 +58,16 @@ onUnmounted(() => {
         <p class="mt-4 max-w-xl text-neutral-400 font-light mx-auto md:mx-0">
           Clear scope, clear timeline, clear price. Pick a package or tell me what you need.
         </p>
+        <label class="mt-6 inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-500">
+          Prices in
+          <select
+            :value="currency"
+            class="rounded-full border border-white/15 bg-neutral-900 px-4 py-2 text-xs font-bold tracking-widest text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+            @change="setCurrency(($event.target as HTMLSelectElement).value)"
+          >
+            <option v-for="c in currencies" :key="c.code" :value="c.code">{{ c.code }}</option>
+          </select>
+        </label>
       </div>
 
       <div class="services-grid grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 lg:gap-6">
@@ -75,7 +89,7 @@ onUnmounted(() => {
 
           <div class="mt-6 flex items-end gap-2">
             <span class="text-xs uppercase tracking-widest text-neutral-500 pb-1.5">From</span>
-            <span class="text-4xl font-black tracking-tight">{{ service.price }}</span>
+            <span class="text-4xl font-black tracking-tight">{{ formatPrice(service.priceUsd, currency) }}</span>
           </div>
           <div class="mt-2 inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-neutral-400">
             <Clock class="h-3.5 w-3.5" :stroke-width="2" />
