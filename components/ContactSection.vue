@@ -2,7 +2,8 @@
 import { ref, onMounted, onUnmounted, nextTick } from 'vue'
 import gsap from 'gsap'
 import ScrollTrigger from 'gsap/ScrollTrigger'
-import { Mail, Phone, MapPin, Linkedin, Send, ArrowUpRight, Check, Clock } from 'lucide-vue-next'
+import { Mail, Phone, MapPin, Linkedin, Send, ArrowUpRight, Check, Clock, MessageCircle } from 'lucide-vue-next'
+import { whatsappLink, WHATSAPP_DISPLAY } from '@/utils/site'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -13,6 +14,7 @@ const EMAIL = 'roshaanmustafa1@gmail.com'
 
 const contactItems = [
   { label: 'Email', value: EMAIL, href: `mailto:${EMAIL}`, icon: Mail },
+  { label: 'WhatsApp', value: WHATSAPP_DISPLAY, href: whatsappLink(), icon: MessageCircle },
   { label: 'Phone', value: '+92 313 4781894', href: 'tel:+923134781894', icon: Phone },
   { label: 'Location', value: 'Lahore, Pakistan', href: null, icon: MapPin },
   {
@@ -115,7 +117,7 @@ onUnmounted(() => {
 
         <!-- Left: intro + contact details -->
         <div class="lg:col-span-5 flex flex-col">
-          <span class="contact-label text-neutral-500 uppercase tracking-[0.2em] text-xs font-bold mb-6 block">05 — Connect</span>
+          <span class="contact-label text-neutral-500 uppercase tracking-[0.2em] text-xs font-bold mb-6 block">07 — Connect</span>
 
           <h2 class="contact-title text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-[0.9] mb-6">
             Let's<br />Talk<span class="text-neutral-500">.</span>

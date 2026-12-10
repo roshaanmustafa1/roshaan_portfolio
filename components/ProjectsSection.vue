@@ -307,7 +307,7 @@ onUnmounted(() => {
     <div class="container mx-auto px-6 md:px-12 relative z-10 max-w-[1920px]">
       <div class="proj-header mb-12 md:mb-16 flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
         <div>
-          <span class="proj-label text-neutral-500 uppercase tracking-[0.2em] text-xs font-bold mb-4 block">04 — Selected Works</span>
+          <span class="proj-label text-neutral-500 uppercase tracking-[0.2em] text-xs font-bold mb-4 block">05 — Selected Works</span>
           <h2 class="proj-title text-4xl md:text-5xl font-black uppercase tracking-tight">Featured Projects</h2>
         </div>
         <p class="proj-desc text-neutral-400 font-light max-w-sm md:text-right">

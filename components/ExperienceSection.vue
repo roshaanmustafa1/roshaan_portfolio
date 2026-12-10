@@ -192,7 +192,7 @@ onUnmounted(() => {
       <div class="mb-16 md:mb-20">
         <span
           class="exp-label text-neutral-500 uppercase tracking-[0.2em] text-xs font-bold mb-4 block"
-          >03 — Resume</span
+          >04 — Resume</span
         >
         <h2
           class="exp-title text-4xl md:text-6xl font-black uppercase tracking-tighter"

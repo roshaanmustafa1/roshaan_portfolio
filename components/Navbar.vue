@@ -89,8 +89,10 @@ onUnmounted(() => {
 const navLinks = [
   { name: 'About', href: '#about' },
   { name: 'Skills', href: '#skills' },
+  { name: 'Services', href: '#services' },
   { name: 'Experience', href: '#experience' },
   { name: 'Projects', href: '#projects' },
+  { name: 'Case Studies', href: '#case-studies' },
   { name: 'Contact', href: '#contact' }
 ]
 </script>
@@ -120,7 +122,7 @@ const navLinks = [
       </NuxtLink>
 
       <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-10">
+      <nav class="hidden md:flex items-center gap-5 lg:gap-8 xl:gap-10">
         <a 
           v-for="link in navLinks" 
           :key="link.name" 
@@ -174,20 +176,20 @@ const navLinks = [
     :class="{ 'pointer-events-auto': isMobileMenuOpen }"
     @click="closeMobileMenu"
   >
-    <nav class="flex flex-col items-center gap-8" @click.stop>
+    <nav class="flex flex-col items-center gap-5" @click.stop>
       <a 
         v-for="link in navLinks" 
         :key="link.name" 
         :href="link.href"
         @click="closeMobileMenu"
-        class="mobile-nav-link text-4xl font-black uppercase tracking-tighter text-white hover:text-neutral-500 transition-colors"
+        class="mobile-nav-link text-3xl font-black uppercase tracking-tighter text-white hover:text-neutral-500 transition-colors"
       >
         {{ link.name }}
       </a>
       <a 
         href="#contact" 
         @click="closeMobileMenu"
-        class="mobile-nav-link mt-8 px-10 py-4 border border-white/20 rounded-full text-sm uppercase tracking-widest font-bold"
+        class="mobile-nav-link mt-6 px-10 py-4 border border-white/20 rounded-full text-sm uppercase tracking-widest font-bold"
       >
         Let's Talk
       </a>
