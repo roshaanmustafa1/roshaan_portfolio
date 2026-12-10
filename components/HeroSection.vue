@@ -459,7 +459,7 @@ onUnmounted(() => {
 
           <!-- Stat cards -->
           <div class="hero-float absolute -left-3 top-[20%] z-30 rounded-2xl border border-white/10 bg-neutral-950/90 px-4 py-3 shadow-xl sm:-left-8">
-            <div class="text-2xl font-black tracking-tighter leading-none">3+</div>
+            <div class="text-2xl font-black tracking-tighter leading-none">5+</div>
             <div class="mt-1 text-[10px] font-bold uppercase tracking-widest text-neutral-500">Years Exp.</div>
           </div>
           <div class="hero-float hero-float-delay absolute -right-3 top-[44%] z-30 rounded-2xl border border-white/10 bg-neutral-950/90 px-4 py-3 shadow-xl sm:-right-8">
